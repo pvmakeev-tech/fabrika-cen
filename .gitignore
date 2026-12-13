@@ -31,3 +31,7 @@ __pycache__/
 
 # keep package assets that are intentionally tracked
 !fabrika/icon.png
+
+# documentation images and synthetic demo inputs are tracked
+!docs/images/*.png
+!demo/photos/*.jpg
