@@ -1,0 +1,33 @@
+# runtime data — never commit
+data/
+models/
+models_ii/
+runtime/
+tmp/
+backups/
+updates/
+logs/
+Запуски/
+venv/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# photos, spreadsheets, results
+*.xlsx
+*.xls
+*.csv
+*.heic
+*.heif
+*.jpg
+*.jpeg
+*.png
+*.mov
+*.mp4
+*.gguf
+*.onnx
+*.har
+
+# keep package assets that are intentionally tracked
+!fabrika/icon.png

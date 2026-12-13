@@ -1,0 +1,20 @@
+{
+ "id": "company",
+ "title": "Профиль компании",
+ "chains": [
+  "pyat",
+  "magnit",
+  "dixy",
+  "chizhik",
+  "lenta",
+  "auchan",
+  "globus",
+  "perek",
+  "kb"
+ ],
+ "template": "templates/price_template.xlsx",
+ "template_status": "not shipped (choose your own template in the app)",
+ "mapping": "по шапке файла (fill.py); свой шаблон выбирается в «Система → Профиль компании»",
+ "subdir": "",
+ "file_name": "{stem}_заполнено_{col}_{dd.mm.yyyy_HHMMSS}.xlsx"
+}
